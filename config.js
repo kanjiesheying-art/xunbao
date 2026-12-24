@@ -6,7 +6,7 @@ window.SITE = {
   FINAL_PASSWORD: "ZHUIFENG2027",
   // 每关 -> 下一关的通关口令（上一关线索得到的关键词）
   ANSWERS: {
-    "level1": "4号楼417",
+    "level1": "417",
     "level2": "体育馆",
     "level3": "物理实验室",
     "level4": "体育馆",
