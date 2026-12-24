@@ -17,7 +17,7 @@
 ## 二、这套二维码“长什么样”的说明
 `散落码打印总图_A4.png` 与 `print.html` 生成的二维码，编码的都是：
 `BASE_URL + scan.html?c=编号`（编号为 A01~A20）。
-打印图当前用的是占位域名 `https://YOUR-USERNAME.github.io/sanma/`，正式使用前必须换成你自己的域名后重新打印。
+打印图的 BASE_URL 已设为 `https://kanjiesheying-art.github.io/xunbao/sanma/`（GitHub Pages 部署地址）；若换域名需改 config.js 后重新打印。
 
 ## 三、五分钟上手
 1. 打开 `config.js`，把 `BASE_URL` 改成你部署后的真实地址（务必以 `/` 结尾）。

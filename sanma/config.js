@@ -1,7 +1,7 @@
 /* ===== 散码积分 · 总配置（只改这里，其它文件不用动） ===== */
 window.SANMA_CONFIG = {
   // 你部署后的访问域名，必须以 / 结尾。改完后 print.html 打印出的二维码会自动指向它。
-  BASE_URL: "https://YOUR-USERNAME.github.io/sanma/",
+  BASE_URL: "https://kanjiesheying-art.github.io/xunbao/sanma/",
 
   // 计数后端地址：解决“第N个发现者”与“同一人反复刷同一码”的全局判定。
   // 部署好 Cloudflare Worker（见 README 第六节）后把地址粘贴到这里；
