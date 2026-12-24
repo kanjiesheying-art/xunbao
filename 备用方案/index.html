@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐风计划 · 校园散码积分</title><link rel="stylesheet" href="common.css"></head>
+<body><div class="wrap">
+<div class="title">校园散码积分 <span class="em">· 逐风计划</span></div>
+<div class="sub">学校里散落着若干神秘二维码，找到并扫码即可累计积分。发现的码越多，积分越高。</div>
+
+<div class="card">
+  <h2>我的积分</h2>
+  <div class="scoreline">
+    <div><div class="sub">当前积分</div><div class="big" id="myscore">0</div></div>
+    <div><div class="sub">已发现 / 全部</div><div class="big" id="mycount" style="color:#cfe0ff">0 / 20</div></div>
+  </div>
+  <div class="grid" id="chips"></div>
+  <div class="note">积分按你在这台设备上发现过的“不同码”数量累计；重复扫同一码不重复加分。换手机或清除浏览器数据后需重新积累。</div>
+</div>
+
+<div class="card">
+  <h2>玩法说明</h2>
+  <ul class="rule">
+    <li>校园里随机张贴约 <b>20 个</b>二维码，每个码只值一次分。</li>
+    <li>找到后用手机扫码进入本页对应的扫码页，即可记录为“已发现”。</li>
+    <li>扫到后页面会显示<b>你是第几个发现这个码的人</b>，以及你当前的总积分。</li>
+    <li>同一个人反复刷同一码不会重复计分（设备身份自动去重）。</li>
+  </ul>
+  <a class="btn" href="print.html" target="_blank">打印全部线索卡</a>
+</div>
+<footer>逐风计划 · 航模社出品</footer>
+</div>
+<script src="config.js"></script><script src="site.js"></script>
+<script>
+(function(){
+  var codes=SANMA.codes||[], found=SANMA.foundList();
+  var g=document.getElementById('chips');
+  codes.forEach(function(c){
+    var d=document.createElement('div');
+    d.className='chip'+(found.indexOf(c)>=0?' on':'');
+    d.textContent=c; g.appendChild(d);
+  });
+  document.getElementById('myscore').textContent=SANMA.score();
+  document.getElementById('mycount').textContent=found.length+' / '+codes.length;
+})();
+</script></body></html>

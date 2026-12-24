@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b1020;--bg2:#121a35;--card:#161f3d;--line:#26315c;--txt:#eaf0ff;--sub:#9fb0d8;--acc:#4f8cff;--acc2:#37d1b0;--gold:#ffce54}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:radial-gradient(1200px 700px at 70%% -10%%,#1a2a55 0%%,var(--bg) 55%%) fixed,var(--bg);color:var(--txt);min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+.title{font-size:26px;font-weight:800;letter-spacing:.5px}
+.title .em{color:var(--acc2)}
+.sub{color:var(--sub);margin-top:6px;font-size:15px}
+.card{background:linear-gradient(180deg,var(--bg2),var(--card));border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:20px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.card h2{font-size:18px;margin-bottom:10px}
+.badge{display:inline-block;background:rgba(79,140,255,.15);color:#cfe0ff;border:1px solid rgba(79,140,255,.4);padding:4px 12px;border-radius:999px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:8px}
+.chip{background:#0f1730;border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;font-size:13px;color:var(--sub);transition:.2s}
+.chip.on{background:rgba(55,209,176,.15);border-color:var(--acc2);color:#d6fff6;font-weight:700}
+.big{font-size:44px;font-weight:800;color:var(--gold);line-height:1.1}
+.scoreline{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--acc),#6aa0ff);color:#fff;border:none;border-radius:12px;padding:13px 22px;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;margin-top:8px}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+.note{color:var(--sub);font-size:13px;margin-top:12px}
+.rule li{margin:6px 0;color:#dbe4ff}
+.ok{color:var(--acc2);font-weight:700}.warn{color:var(--gold);font-weight:700}
+.qrbox{display:flex;flex-direction:column;align-items:center;gap:12px}
+code{background:#0c1530;padding:2px 7px;border-radius:6px;color:#bcd0ff;font-size:13px}
+footer{text-align:center;color:var(--sub);margin-top:34px;font-size:13px}
+@media(max-width:520px){.grid{grid-template-columns:repeat(4,1fr)}.title{font-size:22px}}
