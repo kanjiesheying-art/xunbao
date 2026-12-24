@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐风计划 · 第四关 · 校准</title><link rel="stylesheet" href="common.css"></head>
+<body><div class="card">
+<header><span class="badge">逐风计划 · 第四关 · 校准</span>
+  <h1>「校准」调试台</h1><div class="sub">📍 物理实验室</div></header>
+<div class="body">
+  <div class="sec"><div class="label">本关任务</div>
+    <div class="task">把打乱的航模校准步骤卡片按正确顺序排列：检查重心 → 调整副翼 → 校准舵面 → 试飞微调。排对后卡片背面拼出下一站方位提示。</div>
+    <div class="wish">🎋 新年元素：其中一张卡片写着：新的一年，校准方向，重新出发</div>
+    <div class="part">🧩 通关获得：尾翼碎片 + 下一站线索</div>
+  </div>
+  <div class="sec"><div class="label">获取下一关线索</div>
+    <div class="task" style="font-size:14px;color:#68788a">提示：排对步骤后，读出下一关地点名</div>
+    <input id="ans" placeholder="输入上一关线索得到的关键词" autocomplete="off">
+    <button class="btn" onclick="checkAnswer('level4')">验证通关</button>
+    <button class="btn ghost" onclick="staffReveal()">工作人员模式 · 直接发下一关线索</button>
+    <div id="msg" class="msg"></div>
+    <div id="nextblock" class="qrbox">
+      <div class="qr" id="qr"></div>
+      <div class="cap">下一关：第五关 ·「起飞」跑道</div>
+      <div class="hint">扫码或打印本二维码作纸质线索卡</div>
+    </div>
+  </div>
+</div>
+<footer>进度 ● ● ● ● ○</footer>
+</div>
+<script src="qrcode.min.js"></script><script src="config.js"></script><script src="site.js"></script>
+<script>makeQR('level5','qr');</script>
+</body></html>

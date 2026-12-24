@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐风计划 · 第三关 · 引擎</title><link rel="stylesheet" href="common.css"></head>
+<body><div class="card">
+<header><span class="badge">逐风计划 · 第三关 · 引擎</span>
+  <h1>「引擎」动力核心</h1><div class="sub">📍 体育馆 / 运动场区域</div></header>
+<div class="body">
+  <div class="sec"><div class="label">本关任务</div>
+    <div class="task">体能挑战：参与体育馆 / 笼式正在举行的活动，完成互动挑战即算通关。每个折返点有一面新年愿望小旗，经过时大声念出一个愿望。</div>
+    <div class="wish">🎋 新年元素：折返点愿望旗：大声念出你的新年愿望</div>
+    <div class="part">🧩 通关获得：机身碎片 + 下一站线索</div>
+  </div>
+  <div class="sec"><div class="label">获取下一关线索</div>
+    <div class="task" style="font-size:14px;color:#68788a">提示：完成挑战后由值守人员确认，读出下一关地点名</div>
+    <input id="ans" placeholder="输入上一关线索得到的关键词" autocomplete="off">
+    <button class="btn" onclick="checkAnswer('level3')">验证通关</button>
+    <button class="btn ghost" onclick="staffReveal()">工作人员模式 · 直接发下一关线索</button>
+    <div id="msg" class="msg"></div>
+    <div id="nextblock" class="qrbox">
+      <div class="qr" id="qr"></div>
+      <div class="cap">下一关：第四关 ·「校准」调试台</div>
+      <div class="hint">扫码或打印本二维码作纸质线索卡</div>
+    </div>
+  </div>
+</div>
+<footer>进度 ● ● ● ○ ○</footer>
+</div>
+<script src="qrcode.min.js"></script><script src="config.js"></script><script src="site.js"></script>
+<script>makeQR('level4','qr');</script>
+</body></html>

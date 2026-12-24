@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐风计划 · 终点</title><link rel="stylesheet" href="common.css"></head>
+<body><div class="card">
+<header><span class="badge">逐风计划 · 终点</span>
+  <h1>🎯 终点 ·「翱翔」集结点</h1><div class="sub">📍 校园内视野开阔的草坪 / 广场</div></header>
+<div class="body">
+  <div class="sec"><div class="label">最终任务</div>
+    <div class="task">把集齐的 5 块航模碎片拼成完整航模图，翻过来——背面写着最终密码。输入密码打开终点宝箱。</div>
+    <div class="grid5">
+      <div class="frag">螺旋桨</div><div class="frag">机翼</div><div class="frag">机身</div><div class="frag">尾翼</div><div class="frag">起落架</div>
+    </div>
+  </div>
+  <div class="sec"><div class="label">输入最终密码 · 开箱</div>
+    <input id="pw" placeholder="输入图纸背面的最终密码" autocomplete="off">
+    <button class="btn" onclick="openBox()">🔓 开箱</button>
+    <div id="msg" class="msg"></div>
+    <div id="box" class="qrbox">
+      <div class="cap" style="font-size:16px">🎉 宝箱开启成功！</div>
+      <div class="task" style="margin-top:8px">恭喜完成「逐风计划」！请凭此页面到终点工作人员处领取：</div>
+      <ul class="rules"><li>航模社定制新年纪念品（迷你航模钥匙扣 / 社团贴纸 / 手写新年贺卡）</li><li>校方其他奖励（与其他活动奖品一致）</li><li>每一关解锁的 3D 打印产物兑换</li></ul>
+    </div>
+  </div>
+</div>
+<footer>逐风计划 · 一路顺风</footer>
+</div>
+<script src="config.js"></script><script>
+function openBox(){
+  var v=(document.getElementById('pw').value||"").trim();
+  var m=document.getElementById('msg'), b=document.getElementById('box');
+  if(v===window.SITE.FINAL_PASSWORD){m.className='msg ok';m.textContent='密码正确！';b.classList.add('show');}
+  else{m.className='msg err';m.textContent='密码不对，检查碎片拼合后的背面～';}
+}
+</script>
+</body></html>
