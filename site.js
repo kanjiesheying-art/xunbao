@@ -17,6 +17,9 @@ function checkAnswer(cur){
   else{msg.className="msg err";msg.textContent="口令不对，再想想线索卡上的提示～";}
 }
 function staffReveal(){
+  var pwd=prompt("请输入工作人员密码：");
+  if(pwd===null)return;
+  if(pwd.trim()!=="hmnb123"){alert("密码错误，无法进入工作人员模式。");return;}
   var box=document.getElementById("nextblock"),msg=document.getElementById("msg");
   box.classList.add("show");msg.className="msg ok";msg.textContent="已放行（工作人员模式）。";
 }

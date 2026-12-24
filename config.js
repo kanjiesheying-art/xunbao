@@ -6,10 +6,10 @@ window.SITE = {
   FINAL_PASSWORD: "ZHUIFENG2027",
   // 每关 -> 下一关的通关口令（上一关线索得到的关键词）
   ANSWERS: {
-    "level1": "图书馆",
+    "level1": "四号楼10.6教室",
     "level2": "体育馆",
     "level3": "物理实验室",
-    "level4": "操场",
-    "level5": "草坪"
+    "level4": "体育馆",
+    "level5": "天空之镜"
   }
 };
