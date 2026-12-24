@@ -11,5 +11,13 @@ window.SITE = {
     "level3": "物理实验室",
     "level4": "体育馆",
     "level5": "天空之镜"
+  },
+  // 每关通关后获得的碎片卡页面（背面显示密码的一段）
+  FRAGMENTS: {
+    "level1": "frag1",
+    "level2": "frag2",
+    "level3": "frag3",
+    "level4": "frag4",
+    "level5": "frag5"
   }
 };

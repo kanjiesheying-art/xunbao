@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐风计划 · 终点 · 航模碎片线索卡</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b2545;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:20px 12px}
+.head{color:#fff;text-align:center;margin-bottom:18px}
+.head .badge{display:inline-block;background:rgba(255,255,255,.18);border-radius:20px;padding:4px 14px;font-size:13px;margin-bottom:8px}
+.head h1{font-size:22px}
+.head p{font-size:13px;color:#b9cbe0;margin-top:6px}
+.btn{border:0;border-radius:10px;padding:10px 22px;font-size:14px;font-weight:700;cursor:pointer;background:#ffb703;color:#0b2545;margin-top:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.flip{width:74px;height:230px;perspective:800px;cursor:pointer}
+.inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:12px;overflow:hidden;border:2px solid #d7e3f0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.face.front img{width:100%;height:185px;object-fit:contain;display:block;background:#f5f8fc}
+.face.front .name{font-size:13px;font-weight:700;color:#123a6d;padding:6px 0}
+.face.back{transform:rotateY(180deg);background:#fff8e6;border-color:#ffd166}
+.face.back .t{font-size:12px;color:#7a5b00;margin-bottom:6px}
+.face.back .pw{font-size:15px;font-weight:800;color:#b45309;letter-spacing:1px;text-align:center;padding:0 6px;line-height:1.4}
+.tip{color:#b9cbe0;font-size:12px;margin-top:14px;text-align:center}
+.note{color:#8fa6c0;font-size:12px;margin-top:8px;text-align:center}
+@media print{
+  body{background:#fff;padding:0}
+  .head{color:#000}
+  .head .badge{background:#eee;color:#000}
+  .head p{color:#555}
+  .btn,.tip{display:none}
+  .row{gap:8px}
+  .flip{width:68px;height:215px;cursor:default}
+  .inner{transform:none!important}
+  .face.back{display:none}
+  .face.front{border-color:#999}
+  .note{color:#333}
+}
+</style></head>
+<body>
+<div class="head">
+  <span class="badge">逐风计划 · 终点 · 翱翔</span>
+  <h1>🧩 航模碎片线索卡</h1>
+  <p>集齐 5 块碎片拼出完整 F16 航模侧视图，翻面看最终密码开箱</p>
+  <button class="btn" onclick="window.print()">🖨️ 打印碎片卡</button>
+</div>
+<div class="row" id="row"></div>
+<div class="tip">点击卡片翻面查看背面密码 · 打印后裁开作实体碎片</div>
+<div class="note">5 块按顺序拼合即为完整航模图，背面密码一致</div>
+<script>
+var NAMES=["螺旋桨","机翼","机身","尾翼","起落架"];
+var PW="ZHUIFENG2027";
+var row=document.getElementById("row");
+NAMES.forEach(function(n,i){
+  var f=document.createElement("div");f.className="flip";
+  f.innerHTML='<div class="inner">'+
+    '<div class="face front"><img src="frag_'+i+'.png" alt="'+n+'"><div class="name">'+n+'</div></div>'+
+    '<div class="face back"><div class="t">最终密码</div><div class="pw">'+PW+'</div></div>'+
+  '</div>';
+  f.onclick=function(){f.classList.toggle("on");};
+  row.appendChild(f);
+});
+</script>
+</body></html>
