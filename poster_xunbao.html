@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:750px}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+background:linear-gradient(165deg,#0b2545 0%,#13315c 55%,#1d4e89 100%);
+color:#fff;position:relative;overflow:hidden}
+.poster{width:750px;height:1334px;position:relative;padding:56px 52px;display:flex;flex-direction:column}
+.glow{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5}
+.g1{width:420px;height:420px;background:#3a86ff;top:-120px;right:-120px}
+.g2{width:360px;height:360px;background:#ffb703;bottom:-140px;left:-140px;opacity:.28}
+.plane{position:absolute;font-size:110px;opacity:.16;top:300px;right:30px;transform:rotate(-18deg)}
+.badge{display:inline-block;align-self:flex-start;font-size:22px;background:rgba(255,255,255,.16);
+border:1px solid rgba(255,255,255,.3);padding:8px 22px;border-radius:99px;letter-spacing:3px}
+.title{font-size:78px;font-weight:900;line-height:1.1;margin-top:30px;letter-spacing:2px;
+background:linear-gradient(90deg,#fff,#cfe0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:28px;color:#ffb703;font-weight:700;margin-top:12px;letter-spacing:5px}
+.slogan{font-size:23px;color:rgba(255,255,255,.82);margin-top:16px;line-height:1.6}
+.play{margin-top:34px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+border-radius:22px;padding:24px 28px}
+.play h3{font-size:25px;color:#cfe0ff;letter-spacing:2px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.step{display:flex;align-items:center;gap:16px;margin:11px 0;font-size:23px;color:#eaf1fb}
+.dot{flex:none;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#3a86ff,#1d4e89);
+display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:800}
+.frag{margin-top:22px}
+.frag .cap{font-size:22px;color:#ffb703;font-weight:700;letter-spacing:2px;margin-bottom:12px}
+.frag .row{display:flex;gap:10px;flex-wrap:wrap}
+.frag .chip{flex:1;min-width:96px;text-align:center;background:rgba(255,255,255,.14);
+border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:13px 4px;font-size:22px;color:#fff}
+.prize{margin-top:auto;background:linear-gradient(120deg,rgba(255,183,3,.22),rgba(255,183,3,.08));
+border:1px solid rgba(255,183,3,.5);border-radius:22px;padding:24px 28px}
+.prize h3{font-size:25px;color:#ffd166;letter-spacing:2px;margin-bottom:12px}
+.prize ul{list-style:none}
+.prize li{font-size:24px;color:#fff;margin:10px 0;display:flex;align-items:center;gap:12px}
+.prize li::before{content:"✦";color:#ffb703;font-size:21px}
+.foot{margin-top:24px;display:flex;justify-content:space-between;align-items:flex-end;
+border-top:1px dashed rgba(255,255,255,.3);padding-top:18px}
+.foot .org{font-size:22px;color:rgba(255,255,255,.85);line-height:1.6}
+.foot .org b{color:#fff;font-size:24px}
+.foot .time{font-size:22px;color:#cfe0ff;text-align:right;line-height:1.6}
+</style></head>
+<body><div class="poster">
+<div class="glow g1"></div><div class="glow g2"></div>
+<div class="plane">✈️</div>
+
+<span class="badge">逐风计划 · 航模社</span>
+<div class="title">校园定向<br>寻宝</div>
+<div class="sub">航模乘风而起 · 新年逐梦而行</div>
+<div class="slogan">自由组队，扫码闯关，集齐 5 块航模碎片，拼出参赛机图纸，终点开箱领新年好礼！</div>
+
+<div class="play">
+  <h3>🧭 玩法路线</h3>
+  <div class="step"><span class="dot">1</span>到指定位置扫码，获取线索卡</div>
+  <div class="step"><span class="dot">2</span>逐关闯关，集齐 5 块航模碎片</div>
+  <div class="step"><span class="dot">3</span>拼出完整航模图，输入密码开箱</div>
+</div>
+
+<div class="frag">
+  <div class="cap">要集齐的 5 块碎片</div>
+  <div class="row">
+    <div class="chip">螺旋桨</div><div class="chip">机翼</div><div class="chip">机身</div>
+    <div class="chip">尾翼</div><div class="chip">起落架</div>
+  </div>
+</div>
+
+<div class="prize">
+  <h3>🎁 终点领奖</h3>
+  <ul>
+    <li>Pstore 平和周边</li>
+    <li>Houses 积分</li>
+    <li>累计 token</li>
+  </ul>
+</div>
+
+<div class="foot">
+  <div class="org"><b>上海市民办平和学校（碧云校区）</b><br>航模社 出品</div>
+  <div class="time">周五全天<br>在校即可参与</div>
+</div>
+</div></body></html>

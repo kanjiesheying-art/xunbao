@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:750px}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+background:linear-gradient(165deg,#0b2545 0%,#13315c 50%,#134074 100%);
+color:#fff;position:relative;overflow:hidden}
+.poster{width:750px;height:1334px;position:relative;padding:48px 46px;display:flex;flex-direction:column}
+.glow{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5}
+.g1{width:420px;height:420px;background:#3a86ff;top:-120px;left:-120px}
+.g2{width:380px;height:380px;background:#06d6a0;bottom:-140px;right:-140px;opacity:.3}
+.qrdeco{position:absolute;font-size:90px;opacity:.14;top:320px;right:32px;transform:rotate(12deg)}
+.badge{display:inline-block;align-self:flex-start;font-size:21px;background:rgba(255,255,255,.16);
+border:1px solid rgba(255,255,255,.3);padding:7px 20px;border-radius:99px;letter-spacing:3px}
+.title{font-size:84px;font-weight:900;line-height:1.05;margin-top:22px;letter-spacing:2px;
+background:linear-gradient(90deg,#fff,#a7f3d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:25px;color:#06d6a0;font-weight:700;margin-top:8px;letter-spacing:4px}
+.slogan{font-size:21px;color:rgba(255,255,255,.82);margin-top:12px;line-height:1.5}
+.rules{margin-top:22px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+border-radius:20px;padding:20px 24px}
+.rules h3{font-size:24px;color:#a7f3d0;letter-spacing:2px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.rule{display:flex;align-items:flex-start;gap:12px;margin:10px 0;font-size:20px;color:#eaf1fb;line-height:1.45}
+.dot{flex:none;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#06d6a0,#1d4e89);
+display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;margin-top:1px}
+.rule b{color:#fff}
+.rule .hl{color:#ffd166;font-weight:700}
+.score{margin-top:20px;display:flex;gap:14px}
+.score .box{flex:1;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+border-radius:16px;padding:16px 8px;text-align:center}
+.score .num{font-size:44px;font-weight:900;color:#ffd166;line-height:1}
+.score .lab{font-size:18px;color:rgba(255,255,255,.8);margin-top:7px}
+.prize{margin-top:auto;background:linear-gradient(120deg,rgba(6,214,160,.22),rgba(6,214,160,.06));
+border:1px solid rgba(6,214,160,.5);border-radius:20px;padding:18px 24px}
+.prize h3{font-size:23px;color:#7ef0c4;letter-spacing:2px;margin-bottom:10px}
+.prize ul{list-style:none}
+.prize li{font-size:22px;color:#fff;margin:8px 0;display:flex;align-items:center;gap:12px}
+.prize li::before{content:"✦";color:#06d6a0;font-size:19px}
+.foot{margin-top:18px;display:flex;justify-content:space-between;align-items:flex-end;
+border-top:1px dashed rgba(255,255,255,.3);padding-top:14px}
+.foot .org{font-size:20px;color:rgba(255,255,255,.85);line-height:1.5}
+.foot .org b{color:#fff;font-size:22px}
+.foot .time{font-size:20px;color:#cfe0ff;text-align:right;line-height:1.5}
+</style></head>
+<body><div class="poster">
+<div class="glow g1"></div><div class="glow g2"></div>
+<div class="qrdeco">▦</div>
+
+<span class="badge">逐风计划 · 航模社</span>
+<div class="title">码上寻宝</div>
+<div class="sub">校园散码积分 · 边玩边赚</div>
+<div class="slogan">校园里散落着 20 个神秘二维码，找到并扫码即可累计积分，发现的码越多，积分越高！</div>
+
+<div class="rules">
+  <h3>📋 活动规则</h3>
+  <div class="rule"><span class="dot">1</span><span><b>起点不设固定点</b>，点击链接即可开始，自由组队、不限人数</span></div>
+  <div class="rule"><span class="dot">2</span><span><b>活动范围</b>：校内教学楼、体育馆、实验室等公共区域随机藏码</span></div>
+  <div class="rule"><span class="dot">3</span><span>找到后<b>手机扫码</b>进入对应扫码页，记录为「已发现」</span></div>
+  <div class="rule"><span class="dot">4</span><span>积分按设备<b>去重累计</b>，反复刷同一码不加分</span></div>
+  <div class="rule"><span class="dot">5</span><span><b>终点：天空之镜</b>，凭积分兑换奖品，<span class="hl">前 8 名</span>由工作人员最终判定，可自选奖品</span></div>
+</div>
+
+<div class="score">
+  <div class="box"><div class="num">20</div><div class="lab">个神秘码</div></div>
+  <div class="box"><div class="num">越多</div><div class="lab">积分越高</div></div>
+  <div class="box"><div class="num">去重</div><div class="lab">重复不加分</div></div>
+</div>
+
+<div class="prize">
+  <h3>🎁 奖品（前 8 名自选）</h3>
+  <ul>
+    <li>Pstore 平和周边</li>
+    <li>Houses 积分</li>
+    <li>累计 token</li>
+  </ul>
+</div>
+
+<div class="foot">
+  <div class="org"><b>上海市民办平和学校（碧云校区）</b><br>航模社 出品</div>
+  <div class="time">周五 13:30 开始<br>终点：天空之镜</div>
+</div>
+</div></body></html>

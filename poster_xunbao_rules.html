@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:750px}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+background:linear-gradient(165deg,#0b2545 0%,#13315c 55%,#1d4e89 100%);
+color:#fff;position:relative;overflow:hidden}
+.poster{width:750px;height:1334px;position:relative;padding:48px 46px;display:flex;flex-direction:column}
+.glow{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5}
+.g1{width:420px;height:420px;background:#3a86ff;top:-120px;right:-120px}
+.g2{width:360px;height:360px;background:#ffb703;bottom:-140px;left:-140px;opacity:.28}
+.plane{position:absolute;font-size:100px;opacity:.15;top:290px;right:24px;transform:rotate(-18deg)}
+.badge{display:inline-block;align-self:flex-start;font-size:21px;background:rgba(255,255,255,.16);
+border:1px solid rgba(255,255,255,.3);padding:7px 20px;border-radius:99px;letter-spacing:3px}
+.title{font-size:70px;font-weight:900;line-height:1.08;margin-top:22px;letter-spacing:2px;
+background:linear-gradient(90deg,#fff,#cfe0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:25px;color:#ffb703;font-weight:700;margin-top:8px;letter-spacing:4px}
+.slogan{font-size:21px;color:rgba(255,255,255,.82);margin-top:12px;line-height:1.5}
+.qrstart{margin-top:18px;display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:14px 18px}
+.qrstart .qrbox{flex:none;width:128px;height:128px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;padding:6px}
+.qrstart .qrbox img,.qrstart .qrbox canvas{width:116px!important;height:116px!important}
+.qrstart .qrtxt{font-size:23px;font-weight:800;color:#fff;line-height:1.5}
+.qrstart .qrtxt span{display:block;font-size:17px;font-weight:400;color:rgba(255,255,255,.8);margin-top:6px}
+.rules{margin-top:22px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+border-radius:20px;padding:20px 24px}
+.rules h3{font-size:24px;color:#cfe0ff;letter-spacing:2px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.rule{display:flex;align-items:flex-start;gap:12px;margin:10px 0;font-size:20px;color:#eaf1fb;line-height:1.45}
+.dot{flex:none;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#3a86ff,#1d4e89);
+display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;margin-top:1px}
+.rule b{color:#fff}
+.rule .hl{color:#ffd166;font-weight:700}
+.prize{margin-top:auto;background:linear-gradient(120deg,rgba(255,183,3,.22),rgba(255,183,3,.08));
+border:1px solid rgba(255,183,3,.5);border-radius:20px;padding:18px 24px}
+.prize h3{font-size:23px;color:#ffd166;letter-spacing:2px;margin-bottom:10px}
+.prize ul{list-style:none}
+.prize li{font-size:22px;color:#fff;margin:8px 0;display:flex;align-items:center;gap:12px}
+.prize li::before{content:"✦";color:#ffb703;font-size:19px}
+.foot{margin-top:18px;display:flex;justify-content:space-between;align-items:flex-end;
+border-top:1px dashed rgba(255,255,255,.3);padding-top:14px}
+.foot .org{font-size:20px;color:rgba(255,255,255,.85);line-height:1.5}
+.foot .org b{color:#fff;font-size:22px}
+.foot .time{font-size:20px;color:#cfe0ff;text-align:right;line-height:1.5}
+</style></head>
+<body><div class="poster">
+<div class="glow g1"></div><div class="glow g2"></div>
+<div class="plane">✈️</div>
+
+<span class="badge">逐风计划 · 航模社</span>
+<div class="title">校园定向<br>寻宝</div>
+<div class="sub">航模乘风而起 · 新年逐梦而行</div>
+<div class="slogan">扫码闯关，集齐 5 块航模碎片，拼出参赛机图纸，终点开箱领新年好礼！</div>
+
+<div class="qrstart">
+  <div class="qrbox" id="startqr"></div>
+  <div class="qrtxt">扫码即玩<span>起点不设固定点，点击链接即可开始</span></div>
+</div>
+
+<div class="rules">
+  <h3>📋 活动规则</h3>
+  <div class="rule"><span class="dot">1</span><span><b>起点不设固定点</b>，点击链接即可开始，自由组队、不限人数</span></div>
+  <div class="rule"><span class="dot">2</span><span><b>活动范围</b>：校内教学楼、体育馆、物理实验室等公共区域</span></div>
+  <div class="rule"><span class="dot">3</span><span>逐关<b>扫码闯关共 5 关</b>，集齐 5 块航模碎片拼成完整航模图</span></div>
+  <div class="rule"><span class="dot">4</span><span>输入图纸<b>背面密码</b>，到终点开箱领奖</span></div>
+  <div class="rule"><span class="dot">5</span><span><b>终点：天空之镜</b>，<span class="hl">前 8 名完成者</span>由工作人员最终判定，可自选奖品</span></div>
+  <div class="rule"><span class="dot">6</span><span><b>安全红线</b>：禁入施工区、天台、设备间，听从工作人员指引</span></div>
+</div>
+
+<div class="prize">
+  <h3>🎁 奖品（前 8 名自选）</h3>
+  <ul>
+    <li>Pstore 平和周边</li>
+    <li>Houses 积分</li>
+    <li>累计 token</li>
+  </ul>
+</div>
+
+<div class="foot">
+  <div class="org"><b>上海市民办平和学校（碧云校区）</b><br>航模社 出品</div>
+  <div class="time">周五 13:30 开始<br>终点：天空之镜</div>
+</div>
+</div>
+<script src="qrcode.min.js"></script>
+<script>
+new QRCode(document.getElementById('startqr'),{
+  text:'https://kanjiesheying-art.github.io/xunbao/',
+  width:116,height:116,correctLevel:QRCode.CorrectLevel.M
+});
+</script></body></html>
